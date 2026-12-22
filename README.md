@@ -1,13 +1,14 @@
-# ACC Telemetry — PS5 video research handoff
+# ACC Telemetry · How much can a coach see in a PS5 replay?
 
-**Community handoff · 17 September 2026.** This repository preserves the work on
-extracting driving observations from Assetto Corsa Competizione gameplay video.
-The original maintainer is moving to a separate PC-based project using directly
-available telemetry. Further video/model development here is paused; this snapshot
-is available for anyone interested in studying or continuing the approach.
+When I’m sim racing, I can spend an evening chasing a few tenths. I’d love an AI coach that could sit down with me afterwards, point to a corner and explain what I could try on the next lap.
 
-The PC successor is **not implemented in this repository**. This is a video extraction
-and analysis prototype, not a validated coaching product or a metric trajectory tracker.
+On PS5, the starting point I had was a video. Before I could ask a model to critique my driving, I needed to know which parts of a lap I could actually measure from the screen.
+
+I could recover signals like speed, gear and pedal inputs from the HUD. I couldn’t reliably reconstruct the car’s exact line through a corner. That distinction matters if you’re going to tell a driver where they lost time.
+
+## Where I left it
+
+**Community handoff · 17 September 2026.** I paused the video work when I moved to PC, where I could access telemetry directly. This repository contains the extraction prototype and the evidence behind its limits. The PC project is separate. Automated coaching remains an open question here.
 
 ## What is included
 
